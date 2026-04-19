@@ -30,7 +30,7 @@ See [Hardware Development](./Hardware-Development) page.
 
 ## Software
 The software was written in micropython for Raspberrypi pico.   
-I highly recommend to read [micropython Wiki](https://docs.micropython.org/en/latest/rp2/quickref.html)   ([Unofficial? Japanese Wiki](https://micropython-docs-ja.readthedocs.io/ja/latest/rp2/quickref.html)).
+I highly recommend to read [micropython Wiki](https://docs.micropython.org/en/latest/rp2/quickref.html) ([Unofficial? Japanese Wiki](https://micropython-docs-ja.readthedocs.io/ja/latest/rp2/quickref.html)).   
 For other reference, please see [Software References](./Software-References) (please update this when update library inventory.)   
 
 ### For more details...
