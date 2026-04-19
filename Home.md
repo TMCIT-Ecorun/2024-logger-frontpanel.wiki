@@ -4,6 +4,7 @@ Welcome to the 2024-logger-frontpanel wiki!
 ## Hardware Development
 The hardware for this system consists with based on Raspberrypi pico.   
 But the system currently have no more ports for additional component, it must add dedicated unit for extend.   
+<img width="483" height="433" alt="2025_overview" src="https://github.com/user-attachments/assets/68df89b5-1d83-471c-9835-9696a06b48ad" />
 
 Japanese:   
 このプロジェクトでのハードウェアはラズベリーパイピコをベースとして構成されています。
