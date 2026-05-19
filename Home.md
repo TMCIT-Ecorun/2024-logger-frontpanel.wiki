@@ -17,7 +17,7 @@ Initially we developed the logging system that has no User Interface (just write
 These system sense data to log it with following methods:
 - Temperature and Humidity sensor: I cant remember it... (It seems [DHT11](https://akizukidenshi.com/catalog/g/g107003/) ?)
 - Engine injection timing: sense injection power line with directly on MCU I/O or isolated I/O with photo-coupler
-- RPM: Sense with micro-switch by the wheel.
+- RPM: Sense with lead-switch by the wheel.
 - Engine temperature: Sense with thermo-couple.
 
 I restructure this system due to high risk on maintenance.   
